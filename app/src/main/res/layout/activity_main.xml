@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#101418">
+
+    <TextView
+        android:id="@+id/hudBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:background="#1E293B"
+        android:textColor="#F8FAFC"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:text="HUD (Ko'zoynak): Tayyor" />
+
+    <Button
+        android:id="@+id/btnSpeakUz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="O'zbekcha gapirish (Naushnik)" />
+
+    <Button
+        android:id="@+id/btnSura1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="1-Sura (Fotiha) sinov" />
+
+    <TextView
+        android:id="@+id/logBox"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="16dp"
+        android:padding="12dp"
+        android:background="#161C22"
+        android:textColor="#CBD5E1"
+        android:textSize="15sp"
+        android:text="Log: Hozircha simli naushnik + telefon rejimi." />
+</LinearLayout>
